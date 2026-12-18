@@ -85,9 +85,28 @@
     background: #fff;
   }
 </style></head><body>
+  <script>
+function cariHalaman() {
+  const kataKunci = document.querySelector('.cari-box').value.toLowerCase().trim();
+  const daftarLink = document.querySelectorAll('#page-links a');
+  
+  daftarLink.forEach(link => {
+    const teksLink = link.textContent.toLowerCase();
+    if (teksLink.includes(kataKunci) && kataKunci !== '') {
+      link.style.backgroundColor = '#ffd700';
+      link.style.transition = '0.3s';
+    } else {
+      link.style.backgroundColor = '';
+    }
+  });
+}
+</script>
+
 <header id="atas"><nav><div class="brand"><span class="mark">✦</span><div><b>PUSTAKA SUNDA</b><small>ENSIKLOPEDI DIGITAL</small></div></div><a href="#daftar">Daftar halaman</a></nav>
 <section class="hero"><p class="eyebrow">WARISAN BUDAYA • JAWA BARAT</p><h1>Ensiklopedi <em>Tetekon</em><br>Wayang Golek Sunda</h1><p class="intro">Jelajahi seluruh isi ensiklopedia langsung di website. Gambar halaman asli dan teksnya tersedia di sini—tanpa perlu membuka PDF.</p><div class="stats"><div><strong>36</strong><span>Halaman</span></div><div><strong>01</strong><span>Ensiklopedi digital</span></div><div><strong>∞</strong><span>Bisa dibaca kapan saja</span></div></div></section></header>
-<main><section class="toolbar" id="daftar"><div><p class="eyebrow">RUANG BACA</p><h2>Jelajahi isi buku</h2></div><label class="search"><span>⌕</span><input id="cari" type="search" placeholder="Cari kata atau topik dalam teks…"></label></section>
+<main><section class="toolbar" id="daftar"><div><p class="eyebrow">RUANG BACA</p><h2>Jelajahi isi buku</h2></div><label class="search"><span>⌕</span><input type="text" class="cari-box" placeholder="Cari kata atau topik dalam..." onkeyup="cariHalaman()">
+<button type="button" onclick="cariHalaman()">Cari</button>
+</label></section>
 <div class="layout"><aside><h3>Daftar halaman</h3><div id="page-links"><a href="#halaman-1">Halaman 01</a><a href="#halaman-2">Halaman 02</a><a href="#halaman-3">Halaman 03</a><a href="#halaman-4">Halaman 04</a><a href="#halaman-5">Halaman 05</a><a href="#halaman-6">Halaman 06</a><a href="#halaman-7">Halaman 07</a><a href="#halaman-8">Halaman 08</a><a href="#halaman-9">Halaman 09</a><a href="#halaman-10">Halaman 10</a><a href="#halaman-11">Halaman 11</a><a href="#halaman-12">Halaman 12</a><a href="#halaman-13">Halaman 13</a><a href="#halaman-14">Halaman 14</a><a href="#halaman-15">Halaman 15</a><a href="#halaman-16">Halaman 16</a><a href="#halaman-17">Halaman 17</a><a href="#halaman-18">Halaman 18</a><a href="#halaman-19">Halaman 19</a><a href="#halaman-20">Halaman 20</a><a href="#halaman-21">Halaman 21</a><a href="#halaman-22">Halaman 22</a><a href="#halaman-23">Halaman 23</a><a href="#halaman-24">Halaman 24</a><a href="#halaman-25">Halaman 25</a><a href="#halaman-26">Halaman 26</a><a href="#halaman-27">Halaman 27</a><a href="#halaman-28">Halaman 28</a><a href="#halaman-29">Halaman 29</a><a href="#halaman-30">Halaman 30</a><a href="#halaman-31">Halaman 31</a><a href="#halaman-32">Halaman 32</a><a href="#halaman-33">Halaman 33</a><a href="#halaman-34">Halaman 34</a><a href="#halaman-35">Halaman 35</a><a href="#halaman-36">Halaman 36</a></div></aside><section class="pages" id="pages"><article class="page-card" id="halaman-1" data-page="1">
       <div class="page-head"><span>HALAMAN 01</span><a href="#atas">Kembali ke atas ↑</a></div>
       <img loading="lazy" src="pages/halaman-01.jpg" alt="Tampilan halaman 1 ensiklopedia wayang golek Sunda">
